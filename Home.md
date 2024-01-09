@@ -6,7 +6,7 @@ I would like to give you a warm welcome to my wiki page. My name is Mouaid Alim 
 You can always reach out at: mouaid.alim@mail.utoronto.ca 
 
 # Journal
-My journal entries start here
+My journal entries start here: [Wiki Setup](https://github.com/bcb420-2024/Mouaid_Alim/wiki/1.-Wiki-Setup).
 
 # License
 

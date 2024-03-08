@@ -20,5 +20,6 @@ This page goes over my answers and results for the G:Profiler homework assignmen
 
 ### 4. Limit the size of the returned genesets to be from 5 to 200. Any changes in the results?
 
-* After introducing the limit on the size, the top term returned for the `Gene Ontology Biological Processes` data source was named `antigen processing and presentation`. This gene set had a size of 115 and there were 44 genes from our query in the gene set.
-* After introducing the limit on the size, the top term returned for the `Reactome` data source was named `Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell`. This gene set had a size of 181 and there were 47 genes from our query in the gene set.
+* After introducing the limit on the size, there was a decrease in total number of gene sets in the results of the `Gene Ontology Biological Processes` data source from 1478 gene sets to 1004 gene sets. Additionally, the new top term returned for this data source was named `antigen processing and presentation`. This gene set had a size of 115 and there were 44 genes from our query in the gene set.
+* After introducing the limit on the size, there was a decrease in total number of gene sets in the results of the `Reactome` data source from 131 total gene sets to 106 gene sets. Additionally, the new top term returned for this data source was named `Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell`. This gene set had a size of 181 and there were 47 genes from our query in the gene set.
+# The only change to the results for the `wikiPathways` data sources was a decrease in total number of gene sets in the results from 60 to 58.

@@ -8,6 +8,12 @@ You can always reach out at: mouaid.alim@mail.utoronto.ca
 # Journal
 My journal entries start here: [Wiki Setup](https://github.com/bcb420-2024/Mouaid_Alim/wiki/1.-Wiki-Setup).
 
+Entries:
+
+2. [Docker Basics](https://github.com/bcb420-2024/Mouaid_Alim/wiki/2.-Docker-Basics)
+
+3. 
+
 # License
 
 This work is licensed under a [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/).

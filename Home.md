@@ -12,7 +12,21 @@ Entries:
 
 2. [Docker Basics](https://github.com/bcb420-2024/Mouaid_Alim/wiki/2.-Docker-Basics)
 
-3. 
+3. [Homework 1: Creating and Using a Docker Image](https://github.com/bcb420-2024/Mouaid_Alim/wiki/3.-Homework-1:-Creating-and-Using-a-Docker-Image)
+
+4. [Homework 2: Selecting a Dataset](https://github.com/bcb420-2024/Mouaid_Alim/wiki/4.-Selecting-a-Dataset)
+
+5. [Assignment 1 (Notes and Procedure)](https://github.com/bcb420-2024/Mouaid_Alim/wiki/5.-Assignment-1-(Notes-and-Procedure))
+
+6. [Homework 3: Annotation Source: GENCODE](https://github.com/bcb420-2024/Mouaid_Alim/wiki/6.-Annotation-Source:-GENCODE)
+
+7. [Assignment 2 (Notes, Work, etc)](https://github.com/bcb420-2024/Mouaid_Alim/wiki/7.-Assignment-2-(Notes,-Work,-etc))
+
+8. [Homework 4: G:Profiler Assignment](https://github.com/bcb420-2024/Mouaid_Alim/wiki/8.-Homework-2:-G:Profiler-Assignment)
+
+9. [Homework 5: GSEA](https://github.com/bcb420-2024/Mouaid_Alim/wiki/9.-Homework-5:-GSEA)
+
+10. [Assignment 3](https://github.com/bcb420-2024/Mouaid_Alim/wiki/10.-Assignment-3)
 
 # License
 
